@@ -1,0 +1,41 @@
+# Compiled Java files
+*.class
+
+# Build output folders
+bin/
+out/
+build/
+target/
+
+# Java crash logs
+hs_err_pid*.log
+
+# Log files
+*.log
+
+# Eclipse workspace files
+.metadata/
+.recommenders/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Gradle generated files
+.gradle/
+
+# Maven generated files
+.mvn/wrapper/maven-wrapper.jar
